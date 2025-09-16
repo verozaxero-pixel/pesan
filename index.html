@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Elsa Syakirah</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        /* Halaman Selamat Datang */
+        #welcome-page {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 100;
+            transition: opacity 1s ease;
+        }
+        
+        .welcome-content {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            animation: fadeIn 1.5s ease;
+        }
+        
+        h1 {
+            color: #5a5a5a;
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+        }
+        
+        p {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        
+        #enter-btn {
+            padding: 12px 35px;
+            background: linear-gradient(to right, #6a85b6, #bac8e0);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        #enter-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Halaman Utama */
+        #main-page {
+            display: none;
+            width: 100%;
+            max-width: 800px;
+            opacity: 0;
+            transition: opacity 1.5s ease;
+        }
+        
+        .message-container {
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+        
+        .message {
+            color: #444;
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        
+        .signature {
+            margin-top: 30px;
+            font-style: italic;
+            color: #6a85b6;
+            text-align: right;
+            font-weight: 500;
+        }
+        
+        /* Music Control */
+        .music-control {
+            text-align: center;
+            margin-top: 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+        
+        /* Footer */
+        .footer {
+            text-align: center;
+            color: #777;
+            font-size: 0.9rem;
+            margin-top: 20px;
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .welcome-content, .message-container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            p, .message {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Halaman Selamat Datang -->
+    <div id="welcome-page">
+        <div class="welcome-content">
+            <h1>Selamat Datang</h1>
+            <p>Terima kasih sudah membaca pesan ini. Klik tombol di bawah untuk masuk.</p>
+            <button id="enter-btn">Masuk</button>
+        </div>
+    </div>
+    
+    <!-- Halaman Utama -->
+    <div id="main-page">
+        <div class="message-container">
+            <h2>Untuk Elsa Syakirah</h2>
+            <div class="message">
+                <p>Dear Elsa,</p>
+                <p>Makasih udah baca pesan ini sebelumnya.. juga berkali-kali aku bilang makasih atas semua waktu masa lalu itu dan sebagai orang lama, dan aku orang baru akan mengembalikan kebaikan yang sebelumnya pernah kamu perbuat.</p>
+                <p>Makasih untuk sebelumnya dan aku mau bilang meski image ku di eyland smp udah buruk karena kamu sebari... dan tapi gapapa.... aku akan menempati janjiku ketika aku jadi orang kaya di eylandsmp aku akan memberi mu semua itu semua yang ku punya hanya untuk mu... iyaaa... hanya untuk mu.</p>
+                <p>Dan ingat aku ga pernah sama sekali dendam kepada mu dan berusaha menyebarkan semua aib mu, kemarin ketika aku menggunakan akun XenozBirth dan aku berbicara dengan 1 orang dengan ketikan aku gak nyangka kalo dia udah pacaran sama orang, selebihnya aku lupa....</p>
+                <p>Jujur aku sedang curhat dengan orang ituu.. yapp kamu ga salah itu adalah its kimi karena aku ga tau kamu tiba-tiba aja udah ada cowo baru si bussy makan nya aku terkejut dan aku kira kamu off ternyata kamu kembali login.</p>
+                <p>Kamu masih ingat kamu ngasih web ke aku dan itu adalah web ultah ku, trimakasih sudah effort ke aku yg dulu aku minta maaf sebesar besar nya karena emosi itu ya aku salah dan aku mengakui semua nya, dan saat ini aku masi mengingat kenangan nya.</p>
+                <p>Untuk semua ini tolong kembali lagi login ke server eyland saat ini aku sedang menunggu mu.</p>
+            </div>
+            <p class="signature">- Untukmu selalu -</p>
+        </div>
+        
+        <div class="music-control">
+            <p>Lagu "Rewrite The Stars" sedang diputar...</p>
+        </div>
+        
+        <div class="footer">
+            <p>Pesan ini dibuat dengan tulus dan penuh harap</p>
+        </div>
+    </div>
+    
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2021/10/25/audio_172d7dec90.mp3?filename=rewrite-the-stars-136669.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const welcomePage = document.getElementById('welcome-page');
+            const mainPage = document.getElementById('main-page');
+            const enterBtn = document.getElementById('enter-btn');
+            const bgMusic = document.getElementById('bg-music');
+            
+            // Menangani klik tombol masuk
+            enterBtn.addEventListener('click', function() {
+                // Memutar musik
+                bgMusic.play().catch(error => {
+                    console.log('Autoplay dicegah oleh browser: ', error);
+                    // Fallback untuk browser yang memblokir autoplay
+                    document.body.addEventListener('click', function() {
+                        bgMusic.play();
+                    }, { once: true });
+                });
+                
+                // Animasi transisi halaman
+                welcomePage.style.opacity = '0';
+                
+                setTimeout(function() {
+                    welcomePage.style.display = 'none';
+                    mainPage.style.display = 'block';
+                    
+                    // Animasi munculnya halaman utama
+                    setTimeout(function() {
+                        mainPage.style.opacity = '1';
+                    }, 100);
+                }, 1000);
+            });
+        });
+    </script>
+</body>
+</html>
